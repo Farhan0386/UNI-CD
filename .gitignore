@@ -1,98 +1,129 @@
-# ==========================================
-# UNI-CD | Python & AI/ML Project
-# ==========================================
 
-# Python bytecode
+# ==============================
+# Python
+# ==============================
 __pycache__/
 *.py[cod]
 *$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+build/
+dist/
+wheels/
+pip-wheel-metadata/
 
-# Python environments
+# ==============================
+# Virtual environments
+# ==============================
 .venv/
 venv/
 env/
 ENV/
+.python-version
 
-# Python packaging
-build/
-dist/
-*.egg-info/
-.eggs/
-wheels/
-pip-wheel-metadata/
+# ==============================
+# uv
+# ==============================
+.uv/
 
-# Python testing and type checking
-.pytest_cache/
-.coverage
-.coverage.*
-htmlcov/
-.tox/
-.nox/
-.mypy_cache/
-.pyre/
-.ruff_cache/
-.dmypy.json
-
+# ==============================
 # Jupyter Notebook
+# ==============================
 .ipynb_checkpoints/
-**/.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+jupyter_runtime/
 
-# Data science and ML generated files
-mlruns/
-wandb/
-lightning_logs/
-tensorboard/
-runs/
-checkpoints/
-*.ckpt
-*.pth
-*.pt
-*.onnx
-
-# Dataset files (keep large datasets out of Git)
-data/raw/*
-data/processed/*
-!data/raw/.gitkeep
-!data/processed/.gitkeep
-
-# Model artifacts
-models/
-artifacts/
-
-# Environment variables and secrets
-.env
-.env.*
-!.env.example
-!.env.sample
-
-# IDE and editors
+# ==============================
+# IDEs and editors
+# ==============================
 .vscode/*
 !.vscode/extensions.json
+!.vscode/settings.json
 .idea/
 *.swp
 *.swo
+*~
 
-# Operating system
-.DS_Store
-Thumbs.db
-Desktop.ini
+# ==============================
+# Machine Learning
+# ==============================
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+*.keras
+*.pkl
+*.joblib
 
+# Experiment tracking
+mlruns/
+wandb/
+runs/
+lightning_logs/
+tensorboard/
+
+# Model cache
+.cache/
+huggingface_cache/
+transformers_cache/
+
+# ==============================
+# Datasets and generated data
+# ==============================
+data/raw/
+data/interim/
+data/processed/
+datasets/
+*.csv
+*.parquet
+*.feather
+
+# ==============================
 # Logs and temporary files
+# ==============================
 *.log
 logs/
 tmp/
 temp/
 *.tmp
-*.temp
 
-# Node.js (if used)
-node_modules/
-.pnp/
-.pnp.*
+# ==============================
+# Environment variables / secrets
+# ==============================
+.env
+.env.*
+!.env.example
+secrets/
+credentials.json
+token.json
 
-# Build output
-coverage/
-*.tsbuildinfo
+# ==============================
+# OS files
+# ==============================
+.DS_Store
+Thumbs.db
+Desktop.ini
 
-# Local AI tool configurations
-.cursor/
+# ==============================
+# Coverage and testing
+# ==============================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+
+# ==============================
+# Large generated outputs
+# ==============================
+outputs/
+artifacts/
+checkpoints/
+predictions/
